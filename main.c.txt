@@ -1,3 +1,4 @@
 #include <stdio.h>
 int main() { printf("MASTER says hello!\n"); return 0; }
 printf("Hello again!\n");
+printf("Change from clone!\n");
